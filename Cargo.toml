@@ -1,0 +1,11 @@
+[package]
+name = "joaf-cfbf"
+description = "Jack of all Files - MS Compound File Binary Format Support"
+homepage = "https://github.com/joaf-rs/joaf-cfbf"
+repository = "https://github.com/joaf-rs/joaf-cfbf.git"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
